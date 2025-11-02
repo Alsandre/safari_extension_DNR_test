@@ -1,7 +1,6 @@
 /* globals chrome */
-importScripts("./globMatchToDNRRegex.js");
-importScripts("./extractMime.js");
-importScripts("./util.js");
+// Dependencies loaded via script tags in HTML
+// For service worker, this is bundled in backgroundBundle.js
 
 const allResourceTypes = ["main_frame", "sub_frame", "stylesheet", "script", "image", "font", "object",
 "xmlhttprequest", "ping", "csp_report", "media", "websocket", "other"];
@@ -21,6 +20,12 @@ const transformMatchReplace = (match = "", replace = "") => {
 };
 
 const setupNetRequestRules = (group = {}, deletedRuleIds = [], ruleErrors = {}) => {
+    // Check if declarativeNetRequest API is available (Safari may not support it yet)
+    if (!chrome.declarativeNetRequest) {
+        console.warn('declarativeNetRequest API not available in this browser. Resource override rules will not work.');
+        return Promise.resolve(ruleErrors);
+    }
+    
     const allRuleIds = [];
     const ruleIdToRule = {};
     const rules = group.rules || [];

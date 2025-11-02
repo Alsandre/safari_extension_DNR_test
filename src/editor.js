@@ -1,18 +1,18 @@
 /* globals chrome, ace, js_beautify */
 // Dependencies loaded via script tags in HTML
 
-const ui = getUiElements(document);
+const editorUI = getUiElements(document);
 
 let editor;
 let fileId;
 
 function updateSaveButtons(edited) {
     if (edited) {
-        ui.fileSaveAndCloseBtn.style.color = "#ff0000";
-        ui.fileSaveBtn.style.color = "#ff0000";
+        editorUI.fileSaveAndCloseBtn.style.color = "#ff0000";
+        editorUI.fileSaveBtn.style.color = "#ff0000";
     } else {
-        ui.fileSaveAndCloseBtn.style.color = "#000000";
-        ui.fileSaveBtn.style.color = "#000000";
+        editorUI.fileSaveAndCloseBtn.style.color = "#000000";
+        editorUI.fileSaveBtn.style.color = "#000000";
     }
 }
 
@@ -32,7 +32,7 @@ function editorGuessMode(fileName, file) {
         "text/xml": "xml"
     };
     const mode = mimeToEditorSyntax[data.mime] || "javascript";
-    ui.syntaxSelect.value = mode;
+    editorUI.syntaxSelect.value = mode;
     editor.getSession().setMode("ace/mode/" + mode);
 }
 
@@ -43,8 +43,8 @@ function saveFile() {
 
 function saveFileAndClose() {
     saveFile();
-    ui.editorOverlay.style.display = "none";
-    ui.body.style.overflow = "auto";
+    editorUI.editorOverlay.style.display = "none";
+    editorUI.body.style.overflow = "auto";
 }
 
 function setupEditor() {
@@ -91,48 +91,48 @@ function setupEditor() {
 const openEditor = async (ruleId, match, isInjectFile) => {
     fileId = `f${ruleId}`;
     updateSaveButtons();
-    ui.editorOverlay.style.display = "flex";
-    ui.body.style.overflow = "hidden";
+    editorUI.editorOverlay.style.display = "flex";
+    editorUI.body.style.overflow = "hidden";
     if (!editor) {
         setupEditor();
     }
     match = match || "<Not defined yet>";
-    ui.editLabel.textContent = isInjectFile ? "Editing file:" : "Editing file for match:";
-    ui.matchContainer.textContent = match;
+    editorUI.editLabel.textContent = isInjectFile ? "Editing file:" : "Editing file for match:";
+    editorUI.matchContainer.textContent = match;
 
     const fileStr = (await chrome.storage.local.get(fileId))[fileId] || "";
     editorGuessMode(match, fileStr);
 
     if (chrome.devtools && isChrome()) {
-        ui.loadSelect.style.display = "block";
+        editorUI.loadSelect.style.display = "block";
         getTabResources((filteredList) => {
-            ui.loadSelect.innerHTML = "<option value=''>Load content from resource...</option>";
+            editorUI.loadSelect.innerHTML = "<option value=''>Load content from resource...</option>";
             filteredList.forEach((url) => {
                 const newOpt = createEl("option", { value: url });
                 newOpt.textContent = shortenString(url, 250);
-                ui.loadSelect.appendChild(newOpt);
+                editorUI.loadSelect.appendChild(newOpt);
             });
-            ui.loadSelect.value = "";
+            editorUI.loadSelect.value = "";
         });
     } else {
-        ui.loadSelect.style.display = "none";
+        editorUI.loadSelect.style.display = "none";
     }
 
     setEditorVal(fileStr);
 };
 
-ui.fileSaveAndCloseBtn.addEventListener("click", saveFileAndClose);
+editorUI.fileSaveAndCloseBtn.addEventListener("click", saveFileAndClose);
 
-ui.fileSaveBtn.addEventListener("click", saveFile);
+editorUI.fileSaveBtn.addEventListener("click", saveFile);
 
-ui.fileCancelBtn.addEventListener("click", () => {
-    ui.editorOverlay.style.display = "none";
-    ui.body.style.overflow = "auto";
+editorUI.fileCancelBtn.addEventListener("click", () => {
+    editorUI.editorOverlay.style.display = "none";
+    editorUI.body.style.overflow = "auto";
 });
 
-ui.loadSelect.addEventListener("change", () => {
-    const url = ui.loadSelect.value;
-    ui.loadSelect.value = "";
+editorUI.loadSelect.addEventListener("change", () => {
+    const url = editorUI.loadSelect.value;
+    editorUI.loadSelect.value = "";
     if (url) {
         fetch(url).then(d => d.text()).then(data => {
             console.log("!!!!!");
@@ -145,15 +145,15 @@ ui.loadSelect.addEventListener("change", () => {
     }
 });
 
-ui.syntaxSelect.addEventListener("change", function() {
-    editor.getSession().setMode("ace/mode/" + ui.syntaxSelect.value);
+editorUI.syntaxSelect.addEventListener("change", function() {
+    editor.getSession().setMode("ace/mode/" + editorUI.syntaxSelect.value);
 });
 
-ui.findInEditor.addEventListener("click", function() {
+editorUI.findInEditor.addEventListener("click", function() {
     editor.execCommand("find");
 });
 
-ui.beautifyJS.addEventListener("click", function() {
+editorUI.beautifyJS.addEventListener("click", function() {
     setEditorVal(js_beautify(editor.getValue()));
     updateSaveButtons(true);
 });

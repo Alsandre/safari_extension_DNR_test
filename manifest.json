@@ -15,7 +15,7 @@
   },
   "devtools_page": "src/devtools.html",
   "background": {
-    "service_worker": "src/background.js"
+    "service_worker": "src/backgroundBundle.js"
   },
   "permissions": [
     "declarativeNetRequestWithHostAccess",

@@ -1,8 +1,8 @@
-/* globals chrome */
+/* globals chrome, ui */
 // Dependencies loaded via script tags in HTML
+// ui is defined globally in devtoolstab.js
 
-let ui;
-let saveRuleGroup;
+let saveTabRuleGroup;
 
 let currentAddRuleBtn;
 let currentAddRuleFunc;
@@ -40,7 +40,7 @@ function createSaveFunction(groupId) {
         const domain = document.getElementById(`d${groupId}`);
         if (domain) {
             const data = getDomainData(domain);
-            saveRuleGroup(data, opts.removeIds);
+            saveTabRuleGroup(data, opts.removeIds);
         } else {
             setupNetRequestRules({ rules: [] }, opts.removeIds);
             const ruleGroups = (await chrome.storage.local.get({ ruleGroups: [] })).ruleGroups;
@@ -172,9 +172,9 @@ const createDomainMarkup = async (savedData) => {
     return domain;
 };
 
-const tabGroupsInit = (saveRuleGroupFunc) => {
-    ui = getUiElements(document);
-    saveRuleGroup = saveRuleGroupFunc;
+const tabGroupsInit = (saveTabRuleGroupFunc) => {
+    // ui already set globally by devtoolstab.js
+    saveTabRuleGroup = saveTabRuleGroupFunc;
 
     ui.addWebRuleBtn.addEventListener("click", async () => {
         const el = await createWebOverrideMarkup({}, currentSaveFunc);

@@ -1,7 +1,7 @@
 // Dependencies loaded via script tags in HTML
 
 // const app = window.app;
-const ui = getUiElements(document);
+const headerEditorUI = getUiElements(document);
 
 let saveFunc;
 
@@ -84,8 +84,8 @@ function getRule(el) {
 const getHeaderEditRules = () => {
     const reqRules = [];
     const resRules = [];
-    const requestRules = ui.headerRequestRulesContainer.querySelectorAll(".headerEditorRule");
-    const responseRules = ui.headerResponseRulesContainer.querySelectorAll(".headerEditorRule");
+    const requestRules = headerEditorUI.headerRequestRulesContainer.querySelectorAll(".headerEditorRule");
+    const responseRules = headerEditorUI.headerResponseRulesContainer.querySelectorAll(".headerEditorRule");
 
     requestRules.forEach((el) => {
         const rule = getRule(el);
@@ -105,7 +105,7 @@ const getHeaderEditRules = () => {
     };
 };
 
-function parseHeaderDataStr(headerDataStr) {
+function parseHeaderDataStrWeb(headerDataStr) {
     const ans = [];
     const rules = headerDataStr.split(";");
     rules.forEach(function(rule) {
@@ -130,32 +130,32 @@ function parseHeaderDataStr(headerDataStr) {
 
 const openHeaderEditor = (requestHeaderDataStr, responseHeaderDataStr, matchRule, saveFunction) => {
     saveFunc = saveFunction;
-    const requestHeadersData = parseHeaderDataStr(requestHeaderDataStr);
-    const responseHeadersData = parseHeaderDataStr(responseHeaderDataStr);
-    ui.headerRequestRulesContainer.innerHTML = "";
-    ui.headerResponseRulesContainer.innerHTML = "";
+    const requestHeadersData = parseHeaderDataStrWeb(requestHeaderDataStr);
+    const responseHeadersData = parseHeaderDataStrWeb(responseHeaderDataStr);
+    headerEditorUI.headerRequestRulesContainer.innerHTML = "";
+    headerEditorUI.headerResponseRulesContainer.innerHTML = "";
     requestHeadersData.forEach((data) => {
-        ui.headerRequestRulesContainer.appendChild(createHeaderEditorRuleMarkup(data, saveFunc, "request"));
+        headerEditorUI.headerRequestRulesContainer.appendChild(createHeaderEditorRuleMarkup(data, saveFunc, "request"));
     });
     responseHeadersData.forEach((data) => {
-        ui.headerResponseRulesContainer.appendChild(createHeaderEditorRuleMarkup(data, saveFunc, "response"));
+        headerEditorUI.headerResponseRulesContainer.appendChild(createHeaderEditorRuleMarkup(data, saveFunc, "response"));
     });
-    ui.headerMatchContainer.textContent = matchRule || "<Not defined yet>";
-    ui.headerRuleOverlay.style.display = "flex";
-    ui.body.style.overflow = "hidden";
+    headerEditorUI.headerMatchContainer.textContent = matchRule || "<Not defined yet>";
+    headerEditorUI.headerRuleOverlay.style.display = "flex";
+    headerEditorUI.body.style.overflow = "hidden";
 };
 
-ui.closeHeaderRuleEditorBtn.addEventListener("click", () => {
-    ui.headerRuleOverlay.style.display = "none";
-    ui.body.style.overflow = "auto";
+headerEditorUI.closeHeaderRuleEditorBtn.addEventListener("click", () => {
+    headerEditorUI.headerRuleOverlay.style.display = "none";
+    headerEditorUI.body.style.overflow = "auto";
 });
 
-ui.addRequestHeaderBtn.addEventListener("click", () => {
-    ui.headerRequestRulesContainer.appendChild(createHeaderEditorRuleMarkup(undefined, saveFunc, "request"));
+headerEditorUI.addRequestHeaderBtn.addEventListener("click", () => {
+    headerEditorUI.headerRequestRulesContainer.appendChild(createHeaderEditorRuleMarkup(undefined, saveFunc, "request"));
 });
 
-ui.addResponseHeaderBtn.addEventListener("click", () => {
-    ui.headerResponseRulesContainer.appendChild(createHeaderEditorRuleMarkup(undefined, saveFunc, "response"));
+headerEditorUI.addResponseHeaderBtn.addEventListener("click", () => {
+    headerEditorUI.headerResponseRulesContainer.appendChild(createHeaderEditorRuleMarkup(undefined, saveFunc, "response"));
 });
 
 const resPresets = {
@@ -182,15 +182,15 @@ const resPresets = {
     }]
 };
 
-ui.headerPresetsSelect.addEventListener("change", () => {
-    const presetName = ui.headerPresetsSelect.value;
+headerEditorUI.headerPresetsSelect.addEventListener("change", () => {
+    const presetName = headerEditorUI.headerPresetsSelect.value;
     const presets = resPresets[presetName];
-    ui.headerPresetsSelect.value = "";
+    headerEditorUI.headerPresetsSelect.value = "";
     if (presets) {
         // Right now only response presets are allowed.
         presets.forEach((preset) => {
             const markup = createHeaderEditorRuleMarkup(preset, saveFunc, "response");
-            ui.headerResponseRulesContainer.appendChild(markup);
+            headerEditorUI.headerResponseRulesContainer.appendChild(markup);
         });
         saveFunc();
     }
