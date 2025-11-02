@@ -1,0 +1,4 @@
+*.pem
+*.crx
+*.xpi
+.DS_Store

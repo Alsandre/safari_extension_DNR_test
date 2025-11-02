@@ -1,0 +1,572 @@
+{
+  "v": 2,
+  "data": [
+    {
+      "id": 2,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 2,
+          "match": "https://track.adform.net/adfscript/?bn=68715325*",
+          "on": true,
+          "replace": "https://track.adform.net/adfscript/?bn=82073793*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 40,
+          "match": "https://bcdn.codevelop.network/static/campaigns/LGT/CD_25_052_Adisf_LGT_JahreskampagneHamburg2025/src/sbd_v2/*",
+          "on": false,
+          "replace": "https://src.test/sbd_v2_scroll/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 43,
+          "match": "https://bcdn.codevelop.network/static/campaigns/previews_only/Offerz/*",
+          "on": false,
+          "replace": "http://assets.test/campaigns/previews_only/Offerz/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 44,
+          "match": "https://d3ni1l3ellexqg.cloudfront.net/global/publisherHelper.js*",
+          "on": false,
+          "replace": "https://bcdn.codevelop.network/static/adformats/global/publisherHelper.js*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 3,
+          "match": "https://cdn.codevelop.network/adformats/sitebar-desktop/*",
+          "on": true,
+          "replace": "https://sitebar-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 4,
+          "match": "https://bcdn.codevelop.network/static/adformats/sitebar-desktop/*",
+          "on": true,
+          "replace": "https://sitebar-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 5,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/sitebar-desktop/*",
+          "on": true,
+          "replace": "https://sitebar-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 46,
+          "match": "https://media.codevelop.network/static/adformats/sitebar-desktop/*",
+          "on": true,
+          "replace": "https://sitebar-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "",
+      "on": true,
+      "rules": [
+        {
+          "id": 6,
+          "match": "https://cdn.codevelop.network/adformats/dynamic-head-desktop/*",
+          "on": true,
+          "replace": "https://dynamic-head-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 7,
+          "match": "https://bcdn.codevelop.network/static/adformats/dynamic-head-desktop/*",
+          "on": true,
+          "replace": "https://dynamic-head-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 8,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/dynamic-head-desktop/*",
+          "on": false,
+          "replace": "https://dynamic-head-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 50,
+          "match": "https://media.codevelop.network/static/adformats/dynamic-head-desktop/*",
+          "on": true,
+          "replace": "https://dynamic-head-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 9,
+          "match": "https://cdn.codevelop.network/adformats/dynamic-head-mobile/*",
+          "on": true,
+          "replace": "https://dynamic-head-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 10,
+          "match": "https://bcdn.codevelop.network/static/adformats/dynamic-head-mobile/*",
+          "on": true,
+          "replace": "https://dynamic-head-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 11,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/dynamic-head-mobile/*",
+          "on": true,
+          "replace": "https://dynamic-head-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 66,
+          "match": "https://media.codevelop.network/static/adformats/dynamic-head-mobile/*",
+          "on": true,
+          "replace": "https://dynamic-head-mobile.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 13,
+          "match": "https://cdn.codevelop.network/adformats/midscroll-desktop/*",
+          "on": true,
+          "replace": "https://midscroll-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 14,
+          "match": "https://bcdn.codevelop.network/static/adformats/midscroll-desktop/*",
+          "on": true,
+          "replace": "https://midscroll-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 15,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/midscroll-desktop/*",
+          "on": true,
+          "replace": "https://midscroll-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 76,
+          "match": "https://media.codevelop.network/static/adformats/midscroll-desktop/*",
+          "on": true,
+          "replace": "https://midscroll-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 16,
+          "match": "https://cdn.codevelop.network/adformats/midscroll-mobile/*",
+          "on": true,
+          "replace": "https://midscroll-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 17,
+          "match": "https://bcdn.codevelop.network/static/adformats/midscroll-mobile/*",
+          "on": true,
+          "replace": "https://midscroll-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 18,
+          "match": "https://media.codevelop.network/static/adformats/midscroll-mobile/*",
+          "on": true,
+          "replace": "https://midscroll-mobile.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "=============== WAD",
+      "on": false,
+      "rules": [
+        {
+          "id": 19,
+          "match": "https://cdn.codevelop.network/adformats/welcome-ad-desktop/*",
+          "on": true,
+          "replace": "https://welcome-ad-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 20,
+          "match": "https://bcdn.codevelop.network/static/adformats/welcome-ad-desktop/*",
+          "on": true,
+          "replace": "https://welcome-ad-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 21,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/welcome-ad-desktop/*",
+          "on": true,
+          "replace": "https://welcome-ad-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 65,
+          "match": "https://media.codevelop.network/static/adformats/welcome-ad-desktop/*",
+          "on": true,
+          "replace": "https://welcome-ad-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 22,
+          "match": "https://cdn.codevelop.network/adformats/welcome-ad-mobile/*",
+          "on": true,
+          "replace": "https://welcome-ad-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 23,
+          "match": "https://bcdn.codevelop.network/static/adformats/welcome-ad-mobile/*",
+          "on": true,
+          "replace": "https://welcome-ad-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 24,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/welcome-ad-mobile/*",
+          "on": true,
+          "replace": "https://welcome-ad-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 68,
+          "match": "https://media.codevelop.network/static/adformats/welcome-ad-mobile/*",
+          "on": true,
+          "replace": "https://welcome-ad-mobile.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 25,
+          "match": "https://cdn.codevelop.network/adformats/double-sitebar-desktop/*",
+          "on": true,
+          "replace": "https://double-sitebar-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 26,
+          "match": "https://bcdn.codevelop.network/static/adformats/double-sitebar-desktop/*",
+          "on": true,
+          "replace": "https://double-sitebar-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 27,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/double-sitebar-desktop/*",
+          "on": true,
+          "replace": "https://double-sitebar-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 28,
+          "match": "https://cdn.codevelop.network/adformats/dynamic-branding-wall-desktop/*",
+          "on": true,
+          "replace": "https://dynamic-branding-wall-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 29,
+          "match": "https://bcdn.codevelop.network/static/adformats/dynamic-branding-wall-desktop/*",
+          "on": true,
+          "replace": "https://dynamic-branding-wall-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 54,
+          "match": "https://media.codevelop.network/static/adformats/dynamic-branding-wall-desktop/*",
+          "on": true,
+          "replace": "https://dynamic-branding-wall-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 36,
+          "match": "https://bcdn.codevelop.network/static/campaigns/Porsche/CD_24_110_Drop8_Porsche_TaycanPush/*",
+          "on": false,
+          "replace": "https://CD_24_110_Drop8_Porsche_TaycanPush.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 37,
+          "match": "https://bcdn.codevelop.network/static/adformats/sitebar/fitToScreen.js",
+          "on": false,
+          "replace": "https://sitebar-desktop.test/fitToScreen.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 38,
+          "match": "https://bcdn.codevelop.network/static/adformats/sitebar/fitToScreen.js",
+          "on": true,
+          "replace": "https://sitebar-desktop.test/fitToScreen.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 41,
+          "match": "https://track.adform.net/adfscript/?bn=68077958*",
+          "on": true,
+          "replace": "https://track.adform.net/adfscript/?bn=74466924*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 35,
+          "match": "https://bcdn.codevelop.network/static/adformats/global/publisherHelper/v0.10.4.4.js",
+          "on": true,
+          "replace": " https://welcome-ad-mobile.test/publisherHelper.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 67,
+          "match": "https://d3ni1l3ellexqg.cloudfront.net/global/publisherHelper.js",
+          "on": false,
+          "replace": "https://dynamic-head-mobile.test/publisherHelper.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 69,
+          "match": "https://bcdn.codevelop.network/static/adformats/global/publisherHelper.js",
+          "on": false,
+          "replace": " https://sitebar-desktop.test/publisherHelper.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 72,
+          "match": "https://d3ni1l3ellexqg.cloudfront.net/global/publisherHelper.js",
+          "on": false,
+          "replace": " https://dynamic-head-desktop.test/publisherHelper.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 80,
+          "match": "*68077958*",
+          "on": false,
+          "replace": "*84262029*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 47,
+          "match": "https://bcdn.codevelop.network/static/campaigns/*",
+          "on": true,
+          "replace": "https://campaigns.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 56,
+          "match": "https://previews-only.b-cdn.net/*",
+          "on": false,
+          "replace": "https://previews-only.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 59,
+          "match": "https://codevelop.b-cdn.net/static/campaigns/*",
+          "on": false,
+          "replace": "https://campaigns.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 77,
+          "match": "https://bcdn.codevelop.network/static/adformats/ad-effects/scratch/scratch-effect.js",
+          "on": false,
+          "replace": "https://ad-effect-templates.test/scratch/src/scratch-effect.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 79,
+          "match": "https://bcdn.codevelop.network/static/campaigns/MigrosSupermarkt/CD_25_178_Dirct_MigrosSupermarkt_Regionalitaet/src/dhd/de*",
+          "on": false,
+          "replace": "https://campaigns.test/MigrosSupermarkt/CD_25_178_Dirct_MigrosSupermarkt_Regionalitaet/src/dhd/fr*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 51,
+          "match": "https://cdn.codevelop.network/adformats/animate-in-view-ad/*",
+          "on": false,
+          "replace": "https://animate-in-view-ad.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 52,
+          "match": "https://track.adform.net/adfscript/?bn=72190506*",
+          "on": false,
+          "replace": "https://track.adform.net/adfscript/?bn=71475868*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 70,
+          "match": "https://track.adform.net/adfscript?bn=72190506*",
+          "on": false,
+          "replace": "https://track.adform.net/adfscript/?bn=81939321*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 71,
+          "match": "https://codevelop.b-cdn.net/static/scripts/scratch-effect/scratch-effect_v.03.js*",
+          "on": false,
+          "replace": "https://ad-effect-templates.test/scratch-effect/scratch-effect.v.03.js*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 61,
+          "match": "https://cdn.codevelop.network/adformats/double-door-mobile/*",
+          "on": true,
+          "replace": "https://double-door-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 62,
+          "match": "https://bcdn.codevelop.network/static/adformats/double-door-mobile/*",
+          "on": true,
+          "replace": "https://double-door-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 63,
+          "match": "https://media.codevelop.network/static/adformats/double-door-mobile/*",
+          "on": true,
+          "replace": "https://double-door-mobile.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 64,
+          "match": "https://s1.adform.net/Banners/Elements/Files/2172715/14158263/bvpath_258/adformats/double-door-mobile/*",
+          "on": true,
+          "replace": "https://double-door-mobile.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 75,
+          "match": "https://codevelop.b-cdn.net/static/scripts/scratch-effect/scratch-effect.js*",
+          "on": false,
+          "replace": "https://effects_webform.test/vanilla/scratch-effect.js",
+          "type": "normalOverride"
+        },
+        {
+          "id": 78,
+          "match": "https://bcdn.codevelop.network/static/campaigns/ZZZ_DoNotTouch/CD_00_003_Mckup_Publishers_Previews/Sunrise/res/dhd/dhd_de.webm*",
+          "on": true,
+          "replace": "https://campaigns.test/Renault/CD_25_205_Drop8_Renault_RafaleETech4X4/src/dhd/it/resize_el.mp4*",
+          "type": "normalOverride"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "",
+      "on": false,
+      "rules": [
+        {
+          "id": 81,
+          "match": "https://cdn.codevelop.network/adformats/double-door-desktop/*",
+          "on": true,
+          "replace": "https://double-door-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 82,
+          "match": "https://bcdn.codevelop.network/static/adformats/double-door-desktop/*",
+          "on": true,
+          "replace": "https://double-door-desktop.test/*",
+          "type": "normalOverride"
+        },
+        {
+          "id": 83,
+          "match": "https://media.codevelop.network/static/adformats/double-door-desktop/*",
+          "on": true,
+          "replace": "https://double-door-desktop.test/*",
+          "type": "normalOverride"
+        }
+      ]
+    }
+  ]
+}
